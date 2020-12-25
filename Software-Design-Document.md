@@ -17,7 +17,7 @@ We will use the spiral development approach because we will work in an area we a
 This project will be an add-on to Unity Game Engine and will work hand to hand with it. Code part will be written in C++ and C#. To write our code in, we will use different text editors and IDEs that will not be a part of our final product.
 
 ## 2.3 Class Diagram
-<p align=center>![Class Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/ClassDiagram.png)</p>
+<center>![Class Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/ClassDiagram.png)</center>
 <p align=center>Figure-1: Class Diagram</p>
 
 ### 2.3.1 Brief Description
