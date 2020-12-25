@@ -34,7 +34,7 @@ Non-Euclidean Area will be an attribute that can be mounted on to GameObjects, i
 Player object will be a controllable object that can be moved by the player.
 
 # 3. Use Case Realizations
-<p align=center>![Use Case Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/UseCaseRealizations.png)</p>
+<center>![Use Case Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/UseCaseRealizations.png)</center>
 <p align=center>Figure-2: Use Case Diagram</p>
 
 
