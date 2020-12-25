@@ -38,5 +38,5 @@ Player object will be a controllable object that can be moved by the player.
 Figure-2: Use Case Diagram
 
 ## 3.1 Brief Description of Figure 2
-### 3.1.1. Add-on Interface
+### 3.1.1 Add-on Interface
 Non-Euclidean Game Engine addon will have its own interface docked into the Unity application and will have 2 buttons that will be used to create a portal and create a Non-Euclidean Area. Clicking either one will spawn its respective object in the game world. After that, created objects will be controllable by Unity's own user interface.
