@@ -17,8 +17,8 @@ We will use the spiral development approach because we will work in an area we a
 This project will be an add-on to Unity Game Engine and will work hand to hand with it. Code part will be written in C++ and C#. To write our code in, we will use different text editors and IDEs that will not be a part of our final product.
 
 ## 2.3 Class Diagram
-![Class Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/ClassDiagram.png)
-<p align=center>Figure-1: Class Diagram<p>
+<p align=center>![Class Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/ClassDiagram.png)</p>
+<p align=center>Figure-1: Class Diagram</p>
 
 ### 2.3.1 Brief Description
 
@@ -34,8 +34,8 @@ Non-Euclidean Area will be an attribute that can be mounted on to GameObjects, i
 Player object will be a controllable object that can be moved by the player.
 
 # 3. Use Case Realizations
-![Use Case Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/UseCaseRealizations.png)
-<p align=center>Figure-2: Use Case Diagram<p>
+<p align=center>![Use Case Diagram](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/UseCaseRealizations.png)</p>
+<p align=center>Figure-2: Use Case Diagram</p>
 
 
 ## 3.1 Brief Description of Figure 2
