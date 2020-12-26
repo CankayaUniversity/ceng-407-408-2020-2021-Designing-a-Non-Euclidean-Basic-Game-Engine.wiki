@@ -11,10 +11,10 @@ While working on this project, it will be more beneficial for us to use the Unit
 
 # 2. Overall Description
 ## 2.1 Product Perspective
-Non-Euclidean Game Engine is for game developers who is making games about Non-Euclidean geometry. These games generally uses portals and camera tricks to change perspective. Game engine has 2 parts which are portals and camera tricks.
+Non-Euclidean Game Engine is for game developers who is making games about Non-Euclidean geometry. These games generally use portals and camera tricks to change perspective. Game engine has 2 parts which are portals and camera tricks.
 
 ### 2.1.1 Development Methodology
-For developing the project we made meetings twice a week in the beginning and end of the week and we divided parts of the project among project members.
+For developing the project, we make meetings twice a week in the beginning and end of the week and we divided parts of the project among project members.
 
 ## 2.2 User Characteristics
 ### 2.2.1 Game Developer<br/>
@@ -79,22 +79,22 @@ Objects in the Non-Euclidean Area will be warped differently depending on the ty
 6. When Player/Camera leaves Non-Euclidean Area, area will return to normal.
 
 ### 3.2.5 Change_Camera Function
-Game Developer may want to use their own camera to change perception of the Non-Euclidean Area so depending on the type of the Non-Euclidean area, system will change the camera defined to the one user wants.
+Game Developer may want to use their own camera to change perception of the Non-Euclidean Area so depending on the type of the Non-Euclidean Area, system will change the camera defined to the one user wants.
 
 **Process:**
 1. Game Developer needs to define an object as a player and/or camera.
 2. Game Developer needs to define a camera that will be changed with the current one.
-3. When Player/Camera collapses with the Non-Euclidean Area, camera will be changed with the one Game Developer has choosen.
+3. When Player/Camera collapses with the Non-Euclidean Area, camera will be changed with the one Game Developer has chosen.
 4. When Player/Camera leaves the Non-Euclidean Area, camera will be changed with the default one.
 
 ## 3.3 Performance Requirement
 Performance is highly relevant to the project the user is working on, scaling with its size. But as a minimum, Unity 2019.1 requires:
 * Windows 7, 8, 10, 64-bit operating system,
 * graphics card with DX10+ capabilities,
-* and a appropriate amount of space in the disk.
+* and an appropriate amount of space in the disk.
 
 ## 3.4 Design Constraints
-Software will be designed as a general non-Euclidean addon to help developers build non-Euclidean game projects. As the plot or gameplay of their project may require specific elements that we can not predict, this project will only cover common elements that can be used in a variety of non-Euclidean game projects.
+Software will be designed as a general non-Euclidean addon to help developers build non-Euclidean game projects. As the plot or gameplay of their project may require specific elements that we can't predict, this project will only cover common elements that can be used in a variety of non-Euclidean game projects.
 
 ## 3.5 Software System Attributes
 ### 3.5.1 Portability
