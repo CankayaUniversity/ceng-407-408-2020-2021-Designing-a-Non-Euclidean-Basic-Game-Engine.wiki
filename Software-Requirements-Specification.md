@@ -40,7 +40,7 @@ There are no external communications interface requirements.
 ### 3.2.1 Create_Portal Function
 Create Portal function will be used to create a portal at the game world when user activates it from the addon menu.
 
-Process:
+**Process:**
 1. Game Developer clicks the appropriate button.
 2. A pre-made portal is put in to the world.
 3. Optionally, Game Developer can set;
@@ -51,7 +51,7 @@ Process:
 ### 3.2.2 Create_NonEuclidean_Area Function
 Create Non-Euclidean Area function will be used to put a non-euclidean area attribute to the selected GameObject when user activates it from the addon menu.
 
-Process:
+**Process:**
 1. Game Developer will select a GameObject, that they pre-made,
 2. Game Developer will click the appropriate button,
 3. Non-Euclidean Area attribute will be put in to the selected GameObject.
@@ -61,7 +61,7 @@ Process:
 ### 3.2.3 Teleport_Player Function
 Objects in the game world will be teleported when they collapse with the Portal object.
 
-Process:
+**Process:**
 1. Object collapses with the portal
 2. If portal has a connected portal, object is teleported to that portal,
 3. if portal doesn't have a connected portal but has coordinates for teleportation, object is teleported to that coordinates,
@@ -70,7 +70,7 @@ Process:
 ### 3.2.4 Warp_Objects Function
 Objects in the Non-Euclidean Area will be warped differently depending on the type of the Non-Euclidean Area, if the Non-Euclidean Area is turned on.
 
-Process:
+**Process:**
 1. Game Developer needs to define an object as a player and/or camera.
 2. If Player/Camera is collapsing with the Non-Euclidean Area;
 3. System will check if the Non-Euclidean Area is turned on,
@@ -81,7 +81,7 @@ Process:
 ### 3.2.5 Change_Camera Function
 Game Developer may want to use their own camera to change perception of the Non-Euclidean Area so depending on the type of the Non-Euclidean area, system will change the camera defined to the one user wants.
 
-Process:
+**Process:**
 1. Game Developer needs to define an object as a player and/or camera.
 2. Game Developer needs to define a camera that will be changed with the current one.
 3. When Player/Camera collapses with the Non-Euclidean Area, camera will be changed with the one Game Developer has choosen.
