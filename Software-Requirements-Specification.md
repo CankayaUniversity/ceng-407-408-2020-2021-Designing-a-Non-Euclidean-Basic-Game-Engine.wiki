@@ -16,11 +16,11 @@ Non-Euclidean Game Engine for game developers who making games about not real en
 ### 2.1.1 Development Methodology
 For developing the project we made meetings twice a week in the beginning and end of the week and we divided parts of the project.
 
-## 2.2 User Characteristic
-### 2.2.1 Game Developers <br/>
-* Participant could be anybody but preferably a game designer or game developer.<br/>
-* Participant must read and understand English language due to engine is English<br/>
-* Participants must have knowledge of game making or game developing.<br/>
+## 2.2 User Characteristics
+### 2.2.1 Game Developer<br/>
+* User could be anybody but preferably a game designer or game developer.<br/>
+* User must be able to read and understand English language due to engine being English<br/>
+* User must have knowledge of game making or game developing and read the guide provided beforehand.<br/>
 
 # 3. Requirements Specification
 ## 3.1 External Interface Requirements
