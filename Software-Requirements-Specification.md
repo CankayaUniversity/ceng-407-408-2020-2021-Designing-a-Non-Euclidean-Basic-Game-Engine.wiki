@@ -37,11 +37,50 @@ Product requires Unity 2019.1 to work.
 There are no external communications interface requirements.
 
 ## 3.2 Functional Requirements
-### 3.2.1 Portal Use Case
-The functions we use for the use of the portal will aim to move the user and the objects that will pass through the portal to the target point by using the position, direction, speed and acceleration of the portal to protect them at the exit of the portal.
+### 3.2.1 Create Portal Use Case
+Create Portal function will be used to create a portal at the game world when user activates it from the addon menu.
 
-### 3.2.2 Non-Euclidean Area Use Case
-The functions we will use in this area aim to make the user believe that moving from environment to another place by changing the environment, even if not in field of vision.
+1. Game Developer clicks the appropriate button.
+2. A pre-made portal is put in to the world.
+3. Optionally, Game Developer can set;
+4. its width and height,
+5. where the user will be teleported with coordinates,
+6. a connected portal, where user will be teleported.
+
+### 3.2.2 Create Non-Euclidean Area Use Case
+Create Non-Euclidean Area function will be used to put a non-euclidean area attribute to the selected GameObject when user activates it from the addon menu.
+
+1. Game Developer will select a GameObject, that they pre-made,
+2. Game Developer will click the appropriate button,
+3. Non-Euclidean Area attribute will be put in to the selected GameObject.
+4. After this, Game Developer can set and change;
+5. its type and status.
+
+### 3.2.3 Teleport Player Use Case
+Objects in the game world will be teleported when they collapse with the Portal object.
+
+1. Object collapses with the portal
+2. If portal has a connected portal, object is teleported to that portal,
+3. if portal doesn't have a connected portal but has coordinates for teleportation, object is teleported to that coordinates,
+4. if portal doesn't have both, object doesn't get teleported. 
+
+### 3.2.4 Warp Objects Use Case
+Objects in the Non-Euclidean Area will be warped differently depending on the type of the Non-Euclidean Area, if the Non-Euclidean Area is turned on.
+
+1. Game Developer needs to define an object as a player and/or camera.
+2. If Player/Camera is collapsing with the Non-Euclidean Area;
+3. System will check if the Non-Euclidean Area is turned on,
+4. If it is turned on, objects will be warped according to type of the non-euclidean area,
+5. if it is turned of or a player/camera is not identified, nothing will happen.
+6. When Player/Camera leaves Non-Euclidean Area, area will return to normal.
+
+### 3.2.5 Change Camera Use Case
+Game Developer may want to use their own camera to change perception of the Non-Euclidean Area so depending on the type of the Non-Euclidean area, system will change the camera defined to the one user wants.
+
+1. Game Developer needs to define an object as a player and/or camera.
+2. Game Developer needs to define a camera that will be changed with the current one.
+3. When Player/Camera collapses with the Non-Euclidean Area, camera will be changed with the one Game Developer has choosen.
+4. When Player/Camera leaves the Non-Euclidean Area, camera will be changed with the default one.
 
 ## 3.3 Performance Requirement
 Performance is highly relevant to the project the user is working on, scaling with its size. But as a minimum, Unity 2019.1 requires Windows 7, 8, 10, 64-bit operating system and graphics card with DX10+ capabilities.
