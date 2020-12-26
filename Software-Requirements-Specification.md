@@ -38,7 +38,7 @@ There are no external communications interface requirements.
 
 ## 3.2 Functional Requirements
 ### 3.2.1 Create_Portal Function
-Create Portal function will be used to create a portal at the game world when user activates it from the addon menu.
+Create Portal function will be used to create a portal at the game world when user activates it from the add-on menu.
 
 **Process:**
 1. Game Developer clicks the appropriate button.
@@ -49,7 +49,7 @@ Create Portal function will be used to create a portal at the game world when us
 6. a connected portal, where user will be teleported.
 
 ### 3.2.2 Create_NonEuclidean_Area Function
-Create Non-Euclidean Area function will be used to put a non-euclidean area attribute to the selected GameObject when user activates it from the addon menu.
+Create Non-Euclidean Area function will be used to put a non-euclidean area attribute to the selected GameObject when user activates it from the add-on menu.
 
 **Process:**
 1. Game Developer will select a GameObject, that they pre-made,
@@ -94,17 +94,17 @@ Performance is highly relevant to the project the user is working on, scaling wi
 * and an appropriate amount of space in the disk.
 
 ## 3.4 Design Constraints
-Software will be designed as a general non-Euclidean addon to help developers build non-Euclidean game projects. As the plot or gameplay of their project may require specific elements that we can't predict, this project will only cover common elements that can be used in a variety of non-Euclidean game projects.
+Software will be designed as a general non-Euclidean add-on to help developers build non-Euclidean game projects. As the plot or gameplay of their project may require specific elements that we can't predict, this project will only cover common elements that can be used in a variety of non-Euclidean game projects.
 
 ## 3.5 Software System Attributes
 ### 3.5.1 Portability
 Non-Euclidean Game Engine is an add-on for Unity thus it can be installed to any Unity instance in any computer with ease.
 
 ### 3.5.2 Performance
-Performance scales with the needs of the user, the base addon only requires Unity's system requirements to work.
+Performance scales with the needs of the user, the base add-on only requires Unity's system requirements to work.
 
 ### 3.5.3 Usability
-Addon will have an understandable and easy to use interface.
+Add-on will have an understandable and easy to use interface.
 
 ### 3.5.4 Availability
 Add-on will work on Unity 2019+ and all operating systems that Unity 2019+ works on.
