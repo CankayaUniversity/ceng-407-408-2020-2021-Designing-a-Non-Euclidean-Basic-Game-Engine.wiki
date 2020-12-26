@@ -9,12 +9,12 @@ Most mechanics available are actually about smoothly moving the player from one 
 
 While working on this project, it will be more beneficial for us to use the Unity Game Engine and C# language, which we are familiar with in this sector, and we think that it can be more efficient while getting help about the problems we face in the rest of the project.
 
-# 2.OVERALL DESCRIPTION
+# 2. Overall Description
 ## 2.1 Product Perspective
-Non-Euclidean Game Engine for game developers who making games about not real enviroment.It is generally used for integrating portals and camera tricks.Game engine has 2 parts portals and camera tricks
+Non-Euclidean Game Engine is for game developers who is making games about Non-Euclidean geometry. These games generally uses portals and camera tricks to change perspective. Game engine has 2 parts which are portals and camera tricks.
 
 ### 2.1.1 Development Methodology
-For developing the project we made meetings twice a week in the beginning and end of the week and we divided parts of the project.
+For developing the project we made meetings twice a week in the beginning and end of the week and we divided parts of the project among project members.
 
 ## 2.2 User Characteristics
 ### 2.2.1 Game Developer<br/>
@@ -104,6 +104,8 @@ Non-Euclidean Game Engine is an add-on for Unity thus it can be installed to any
 Performance scales with the needs of the user, the base addon only requires Unity's system requirements to work.
 
 ### 3.5.3 Usability
-Addon will have an understandable interface.
+Addon will have an understandable and easy to use interface.
 
+### 3.5.4 Availability
+Add-on will work on Unity 2019+ and all operating systems that Unity 2019+ works on.
 
