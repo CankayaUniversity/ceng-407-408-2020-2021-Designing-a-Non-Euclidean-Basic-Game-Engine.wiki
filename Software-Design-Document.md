@@ -65,5 +65,5 @@ _Figure-2: Flowchart_
 
 Figure-2 shows add-on's flowchart of operations and how it should work.
 
-## 3 Add-on Interface
+# 4. Add-on Interface
 Non-Euclidean Game Engine addon will have its own interface docked into the Unity application and will have 2 buttons that will be used to create a portal and create a Non-Euclidean Area. Clicking either one will spawn its respective object in the game world. After that, created objects will be controllable and modificable by Unity's own user interface.
