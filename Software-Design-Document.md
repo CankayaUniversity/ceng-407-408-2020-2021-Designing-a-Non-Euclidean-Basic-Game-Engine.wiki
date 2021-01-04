@@ -27,13 +27,13 @@ _Figure-1: Class Diagram_
 ### 2.3.1 Class Diagram Description
 #### 2.3.1.1 Controller
 Controller will be interacted by the addon interface to create objects.<br>
-*Functions:*
+**Functions:**
 * createPortal: createPortal function will be used by the addon interface to create a portal by calling the overloaded constructor of Portal class, which will require a x, y, z coordinates.
 * createNonEuclideanArea: This function will be used by the addon interface to create a Non-Euclidean Area by calling overloaded constructor of the NonEuclideanArea class, which requires a GameObject to put NonEuclideanArea attribute on.
 
 #### 2.3.1.2 Portal
 Portal will have another portal that it is connected to or coordinates of a point to teleport a player it collapsed with. If both attributes are filled, the connected portal will have the priority.<br>
-*Functions:*
+**Functions:**
 * Set/Get Methods: Set/Get methods are default set/get methods for private variables which will be used by Unity's "Inspector" interface to change attributes of the object.
 * setTeleportLocation: This function is for changing teleport location of the portal and for ease of use to not set each cooardinate one by one.
 * setCoordinates: This function is for changing coordinates of the portal by inputting all values in once and to not set each of them one by one.
@@ -46,7 +46,7 @@ Portal will have another portal that it is connected to or coordinates of a poin
 
 #### 2.3.1.3 Non-Euclidean Area
 Non-Euclidean Area will be an attribute that can be mounted on to GameObjects, if the GameObject has this attribute. When a player is collapsing with this area by being in it, depending on the type of the area, the player camera will be changed by another camera that has different attributes as to perception or game objects will be warped (also depends on the type of the area).<br>
-*Functions:*
+**Functions:**
 * Set/Get Methods: Set/Get methods are default set/get methods for private variables which will be used by Unity's "Inspector" interface to change attributes of the object.
 * warpObjects: Warps objects in the Non-Euclidean Area depending on the Type attribute.
 * changeCamera: Changes DefaultCamera with inputted Camera.
@@ -54,7 +54,7 @@ Non-Euclidean Area will be an attribute that can be mounted on to GameObjects, i
 
 #### 2.3.1.4 Player
 Player object will be a controllable object that can be moved by the player.<br>
-*Functions:*
+**Functions:**
 * Set/Get Methods: Set/Get methods are default set/get methods for private variables which will be used by Unity's "Inspector" interface to change attributes of the object.
 * setLocation: Sets user location for ease of use to not input each coordinate one by one.
 * movementLoop: Moves user depending on the key pressed while in the game playing environment.
