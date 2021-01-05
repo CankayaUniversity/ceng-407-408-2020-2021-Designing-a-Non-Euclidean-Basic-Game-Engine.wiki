@@ -92,7 +92,7 @@ Other than our project's functionality, a basic game also needs to contain some 
 * Gravity,
 * Object Collision,
 * Character movement,
-* Character-Object Interaction,
+* Character-Object Interaction, <br>
 and many more individual functionality based on the needs of the game Game Developer plans to develop.
 
 ## 3.3 Performance Requirement
