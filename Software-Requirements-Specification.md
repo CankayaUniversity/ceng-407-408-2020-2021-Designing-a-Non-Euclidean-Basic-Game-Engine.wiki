@@ -87,6 +87,14 @@ Game Developer may want to use their own camera to change perception of the Non-
 3. When Player/Camera collapses with the Non-Euclidean Area, camera will be changed with the one Game Developer has chosen.
 4. When Player/Camera leaves the Non-Euclidean Area, camera will be changed with the default one.
 
+### 3.2.6 Basic Game Engine Functions
+Other than our project's functionality, a basic game also needs to contain some functionality. These are;
+* Gravity,
+* Object Collision,
+* Character movement,
+* Character-Object Interaction,
+and many more individual functionality based on the needs of the game Game Developer plans to develop.
+
 ## 3.3 Performance Requirement
 Performance is highly relevant to the project the user is working on, scaling with its size. But as a minimum, Unity 2019.1 requires:
 * Windows 7, 8, 10, 64-bit operating system,
