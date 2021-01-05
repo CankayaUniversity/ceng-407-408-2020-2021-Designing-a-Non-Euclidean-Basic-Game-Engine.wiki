@@ -17,7 +17,7 @@ Camera: Camera class for game camera in Unity.
 # 2. Architecture Approach
 ## 2.1 Design Approach
 We will use the spiral development approach because we will work in an area we are not very accustomed to and by using this methodology we can add in new features and take out or change features that can't be implemented in the way we planned beforehand.
-## 2.2 Software To Use
+## 2.2 Software to Use
 This project will be an add-on to Unity Game Engine and will work hand to hand with it. Code part will be written in C++ and C#. To write our code in, we will use different text editors and IDEs that will not be a part of our final product.
 
 ## 2.3 Class Diagram
