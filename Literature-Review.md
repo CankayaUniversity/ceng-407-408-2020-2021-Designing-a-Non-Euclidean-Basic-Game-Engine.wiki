@@ -4,7 +4,7 @@ Nowadays, most game engines and for this reason most of the games use euclidean 
 **Keywords:** Non-Euclidean geometry, Game engine, Euclidean geometry
 
 # 1. Introduction
-Game engines are created and used to develop new games or remake existing ones, they are IDEs for games. They make complex game development process more simple by providing tools to make normally big tasks done easily, while the game engine does all the work in the back. To put it another way, game engines are frameworks designed specifically to be used in development and creation of video games.[1] Unity, Unreal Engine, Source and many more examples can be given for game engines that are used today. 
+Game engines are created and used to develop new games or remake existing ones, they are IDEs for games. They make complex game development processes more simple by providing tools to make normally big tasks done easily, while the game engine does all the work in the back. To put it another way, game engines are frameworks designed specifically to be used in development and creation of video games.[1] Unity, Unreal Engine, Source and many more examples can be given for game engines that are used today. 
 
 Since the creation, or even idea, of the first video game, developers have mainly used Euclidean geometry to represent their games. Because, Euclidean geometry is what we use in tasks we perform in our daily lives. From our way of perceiving the world to the way we represent the fiction world we use in our games. [2] Euclidean geometry that most games use is geometric representation of axioms and theorems on the plane and solid figures employed by the Greek mathematician Euclid.[3]
 
