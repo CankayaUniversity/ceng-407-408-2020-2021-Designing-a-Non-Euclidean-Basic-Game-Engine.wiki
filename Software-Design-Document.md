@@ -59,6 +59,9 @@ Player object will be a controllable object that can be moved by the player.<br>
 * setLocation: Sets user location for ease of use to not input each coordinate one by one.
 * movementLoop: Moves user depending on the key pressed while in the game playing environment.
 
+## 2.4 Unity Functionality
+Unity supplies us with a lot of functionality that will be used in games Game Developers want to develop. And provide means to implement Basic Game Functionality mentioned in Software Specification Requirements. Unity does this by providing pre-made collision detectors implemented into the editor and/or pre-made scripts that can be found on the Unity Store. Since these can be provided by other means and our project's main focus is to help Game Developers with Non-Euclidean functionality we will not implement these into our addon.
+
 # 3. Flowchart
 ![Flowchart](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/Flowchart.png)<br>
 _Figure-2: Flowchart_
