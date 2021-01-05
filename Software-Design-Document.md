@@ -35,7 +35,7 @@ Controller will be interacted by the addon interface to create objects.<br>
 Portal will have another portal that it is connected to or coordinates of a point to teleport a player it collapsed with. If both attributes are filled, the connected portal will have the priority.<br>
 **Functions:**
 * Set/Get Methods: Set/Get methods are default set/get methods for private variables which will be used by Unity's "Inspector" interface to change attributes of the object.
-* setTeleportLocation: This function is for changing teleport location of the portal and for ease of use to not set each cooardinate one by one.
+* setTeleportLocation: This function is for changing the teleport location of the portal and for ease of use to not set each coordinate one by one.
 * setCoordinates: This function is for changing coordinates of the portal by inputting all values in once and to not set each of them one by one.
 * teleportObject: This function is called when an object collapses with the portal and will check if the Portal in question has a Connected Portal or a Teleport Location saved as a variable. If it has both of them Connected Portal will be prioritized.
 * setObjectSize: Multiply object's size attribute depending on the difference between connected portals.
@@ -50,14 +50,14 @@ Non-Euclidean Area will be an attribute that can be mounted on to GameObjects, i
 * Set/Get Methods: Set/Get methods are default set/get methods for private variables which will be used by Unity's "Inspector" interface to change attributes of the object.
 * warpObjects: Warps objects in the Non-Euclidean Area depending on the Type attribute.
 * changeCamera: Changes DefaultCamera with inputted Camera.
-* mainLoop: Loop to check if a object collapses with the Non-Euclidean area and calls appropriate functions depending on the situation.
+* mainLoop: Loop to check if an object collapses with the Non-Euclidean area and calls appropriate functions depending on the situation.
 
 #### 2.3.1.4 Player
 Player object will be a controllable object that can be moved by the player.<br>
 **Functions:**
 * Set/Get Methods: Set/Get methods are default set/get methods for private variables which will be used by Unity's "Inspector" interface to change attributes of the object.
 * setLocation: Sets user location for ease of use to not input each coordinate one by one.
-* movementLoop: Moves user depending on the key pressed while in the game playing environment.
+* movementLoop: Moves users depending on the key pressed while in the game playing environment.
 
 ## 2.4 Unity Functionality
 Unity supplies us with a lot of functionality that will be used in games Game Developers want to develop. And provide means to implement Basic Game Functionality mentioned in Software Specification Requirements. Unity does this by providing pre-made collision detectors implemented into the editor and/or pre-made scripts that can be found on the Unity Store. Since these can be provided by other means and our project's main focus is to help Game Developers with Non-Euclidean functionality we will not implement these into our addon.
