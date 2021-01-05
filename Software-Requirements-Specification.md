@@ -13,11 +13,11 @@ While working on this project, it will be more beneficial for us to use the Unit
 ## 2.1 Product Perspective
 Non-Euclidean Game Engine is for game developers who are making games about Non-Euclidean geometry. These games generally use portals and camera tricks to change perspective. Game engine has 2 parts which are portals and camera tricks.
 
-### 2.1.1 Development Methodology
+### 2.2 Development Methodology
 For developing the project, we meet twice a week in the beginning and end of the week and we divide project parts among project members.
 
-## 2.2 User Characteristics
-### 2.2.1 Game Developer<br/>
+## 2.3 User Characteristics
+### 2.3.1 Game Developer<br/>
 * User could be anybody but preferably a game designer or game developer.<br/>
 * User must be able to read and understand English language due to engine being English<br/>
 * User must have knowledge of game making or game developing and read the guide provided beforehand.<br/>
