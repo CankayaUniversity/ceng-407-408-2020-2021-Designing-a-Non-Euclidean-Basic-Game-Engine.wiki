@@ -62,5 +62,5 @@ Unity supplies us with a lot of functionality that will be used in games Game De
 ![Flowchart](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Designing-a-Non-Euclidean-Basic-Game-Engine/main/Images/Flowchart.png)<br>
 _Figure-2: Flowchart_
 
-Figure-2 shows add-on's flowchart of operations and how it should work.
+Figure-2 shows usage of assets as a flowchart and how it should work.
 
