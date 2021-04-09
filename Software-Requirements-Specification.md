@@ -25,7 +25,7 @@ For developing the project, we meet twice a week in the beginning and end of the
 # 3. Requirements Specification
 ## 3.1 External Interface Requirements
 ### 3.1.1 User Interfaces
-User interfaces will be integrated to Unity as an add-on and will use Unity's own tab system.
+Unity's own user interface will be used to control this project.
 
 ### 3.1.2 Hardware Interfaces
 There are no external hardware interfaces.
@@ -37,29 +37,7 @@ Product requires Unity 2019.1 to work.
 There are no external communications interface requirements.
 
 ## 3.2 Functional Requirements
-### 3.2.1 Create_Portal Function
-Create Portal function will be used to create a portal in the game world when the user activates it from the add-on menu.
-
-**Process:**
-1. Game Developer clicks the appropriate button.
-2. A pre-made portal is put into the world.
-3. Optionally, Game Developer can set;
-4. its width and height,
-5. where the user will be teleported with coordinates,
-6. a connected portal, where users will be teleported.
-
-
-### 3.2.2 Create_NonEuclidean_Area Function
-Create Non-Euclidean Area function will be used to put a non-euclidean area attribute to the selected GameObject when the user activates it from the add-on menu.
-
-**Process:**
-1. Game Developer will select a GameObject, that they pre-made,
-2. Game Developer will click the appropriate button,
-3. Non-Euclidean Area attribute will be put into the selected GameObject.
-4. After this, Game Developer can set and change;
-5. its type and status.
-
-### 3.2.3 Teleport_Object Function
+### 3.2.1 Teleport_Object Function
 Objects in the game world will be teleported when they collapse with the Portal object.
 
 **Process:**
@@ -68,7 +46,7 @@ Objects in the game world will be teleported when they collapse with the Portal 
 3. if portal doesn't have a connected portal but has coordinates for teleportation, object is teleported to that coordinates,
 4. if the portal doesn't have both, the object doesn't get teleported.
 
-### 3.2.4 Warp_Objects Function
+### 3.2.2 Warp_Objects Function
 Objects in the Non-Euclidean Area will be warped differently depending on the type of the Non-Euclidean Area, if the Non-Euclidean Area is turned on.
 
 **Process:**
@@ -79,7 +57,7 @@ Objects in the Non-Euclidean Area will be warped differently depending on the ty
 5. if it is turned off or a player/camera is not identified, nothing will happen.
 6. When the Player/Camera leaves the Non-Euclidean Area, the area will return to normal.
 
-### 3.2.5 Change_Camera Function
+### 3.2.3 Change_Camera Function
 Game Developers may want to use their own camera to change perception of the Non-Euclidean Area so depending on the type of the Non-Euclidean Area, the system will change the camera defined to the one the user wants.
 
 **Process:**
@@ -88,7 +66,7 @@ Game Developers may want to use their own camera to change perception of the Non
 3. When Player/Camera collapses with the Non-Euclidean Area, the camera will be changed with the one the Game Developer has chosen.
 4. When Player/Camera leaves the Non-Euclidean Area, the camera will be changed with the default one.
 
-### 3.2.6 Basic Game Engine Functions
+### 3.2.4 Basic Game Engine Functions
 Other than our project's functionality, a basic game also needs to contain some functionality. These are;
 * Gravity,
 * Object Collision,
@@ -103,17 +81,17 @@ Performance is highly relevant to the project the user is working on, scaling wi
 * and an appropriate amount of space in the disk.
 
 ## 3.4 Design Constraints
-Software will be designed as a general non-Euclidean add-on to help developers build non-Euclidean game projects. As the plot or gameplay of their project may require specific elements that we can't predict, this project will only cover common elements that can be used in a variety of non-Euclidean game projects.
+Software will be designed as a set of non-Euclidean assets to help developers build non-Euclidean game projects. As the plot or gameplay of their project may require specific elements that we can't predict, this project will only cover common elements that can be used in a variety of non-Euclidean game projects.
 
 ## 3.5 Software System Attributes
 ### 3.5.1 Portability
-Non-Euclidean Game Engine is an add-on for Unity thus it can be installed to any Unity instance in any computer with ease.
+Non-Euclidean Game Engine is a set of assets for Unity thus it can be deployed to any Unity instance in any computer with ease.
 
 ### 3.5.2 Performance
-Performance scales with the needs of the user, the base add-on only requires Unity's system requirements to work.
+Performance scales with the needs of the user, the assets only requires Unity's own system requirements to work.
 
 ### 3.5.3 Usability
-Add-on will have an understandable and easy to use interface.
+Assets are a common part of Unity's own usage, thus this product will be easy to use with basic knowledge about Unity itself.
 
 ### 3.5.4 Availability
-Add-on will work on Unity 2019+ and all operating systems that Unity 2019+ works on.
+Assets will work on Unity 2019+ and all operating systems that Unity 2019+ works on.
